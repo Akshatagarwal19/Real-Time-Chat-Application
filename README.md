@@ -104,10 +104,10 @@ http://localhost:5173
 ### Screenshots
 
 ### Login Page
-![Login](./screenshots/login.png)
+![Login](./frontend/screenshots/login.png)
 
 ### Chat Interface
-![Chat](./screenshots/chat.png)
+![Chat](./frontend/screenshots/chat.png)
 
 ---
 
